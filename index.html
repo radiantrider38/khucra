@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>শব্দ নকশা | Vintage Anthology</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Bengali:wght@300;400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --vintage-bg: #e8e2d6;
+            --paper: #f4f1ea;
+            --ink: #2c2a26;
+            --sepia: #705d4b;
+            --border: #d1c9bc;
+        }
+        
+        body {
+            background-color: var(--vintage-bg);
+            color: var(--ink);
+            font-family: 'Noto Serif Bengali', serif;
+            line-height: 1.8;
+            background-image: url('https://www.transparenttextures.com/patterns/parchment.png');
+        }
+
+        .page-container {
+            max-width: 850px;
+            margin: 3rem auto;
+            background: var(--paper);
+            padding: 5rem 4rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            border: 1px solid var(--border);
+            position: relative;
+        }
+
+        /* Vintage decorative line */
+        .vintage-divider {
+            height: 1px;
+            background: var(--border);
+            width: 60%;
+            margin: 4rem auto;
+            position: relative;
+        }
+        .vintage-divider::after {
+            content: "•";
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: var(--paper);
+            padding: 0 1rem;
+            color: var(--sepia);
+            font-size: 1.2rem;
+        }
+
+        .eng-font { font-family: 'EB Garamond', serif; }
+        
+        .header-title {
+            font-family: 'EB Garamond', serif;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-weight: 400;
+        }
+
+        .dropcap::first-letter {
+            float: left;
+            font-size: 4.5rem;
+            line-height: 0.8;
+            padding: 0.5rem 0.8rem 0 0;
+            color: var(--sepia);
+            font-family: 'EB Garamond', serif;
+        }
+
+        .poem-text {
+            text-align: center;
+            font-size: 1.2rem;
+            white-space: pre-line;
+            color: var(--ink);
+            font-style: italic;
+        }
+
+        .prose-text {
+            text-align: justify;
+            font-size: 1.15rem;
+            color: var(--ink);
+        }
+
+        .date-stamp {
+            font-family: 'EB Garamond', serif;
+            font-style: italic;
+            color: var(--sepia);
+            border-top: 1px solid var(--border);
+            display: inline-block;
+            padding-top: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .quote-block {
+            padding: 2rem;
+            margin: 2rem 0;
+            border: 1px double var(--border);
+            text-align: center;
+            font-style: italic;
+            color: var(--sepia);
+        }
+
+        @media (max-width: 768px) {
+            .page-container { margin: 1rem; padding: 2.5rem 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="page-container">
+        
+        <!-- Minimalist Header -->
+        <header class="text-center mb-24">
+            <p class="header-title text-sm text-stone-500 mb-4">A Private Collection of Words</p>
+            <h1 class="text-5xl md:text-6xl font-normal mb-6 text-stone-800">শব্দ নকশা</h1>
+            <div class="w-16 h-[1px] bg-stone-300 mx-auto"></div>
+        </header>
+
+        <!-- Poetry Section -->
+        <section>
+            <h2 class="header-title text-center text-xs mb-12 text-stone-400">Section I: কবিতাগুচ্ছ</h2>
+            <div class="poem-text">
+                মোর রংহীন দুনিয়াতে আলোর বিচ্ছুরণ
+                শীতল আনিলের মৃদু তরঙ্গ 
+                মন কিনারায় খুশির আমেজ 
+                জানো কী ? কেন আজ এত আয়োজন ?
+                বহু দিবস পেরিয়ে , অসংখ্য রাত নির্ঘুম 
+                চোখ বুঝলেই অসম্ভব সুন্দর স্বপ্ন 
+                আর দীপ্তিমাখা তোমার কায়া 
+                ভেসে ওঠে হৃদয় আঙিনাতে হরদম।
+
+                বেহুশ হয়ে পড়ে আছি 
+                কল্পনার ভিড়ে 
+                যাতনায় কাতর যাচ্ছে আজি 
+                হৃদয় সমেত চিড়ে। 
+
+                সুখের ঠিকানা 
+                আজও সব আজানা 
+                শঙ্কায় বাঁচি প্রতিদিন ।
+                নিয়মের সাধনে 
+                ছিন্ন বাধনে 
+                জমেছে কত বেহেসেবী ঋণ। 
+
+                প্রেমহীন দুনিয়াতে ভালো আছি 
+                বেশ ভালো 
+                যেমন সন্ধ্যার তারাদের 
+                ক্ষীণ আলো। 
+                জীবনের পানে চাই 
+                অনিয়ম করি 
+                অপেক্ষাতে রয় না 
+                মাঝিহীন তরী। 
+
+                ঢের সুখ জীবনেতে 
+                নেই ছিটেফোটা 
+                ক্লান্তির স্বাদ। 
+                খেয়ালী সব বাহানা 
+                বহু আগেই বাদ। 
+                তবে হিয়া মাঝে 
+                কিঞ্চিৎ সামান্য 
+                ব্যাথা হয় – 
+                তবুও তাতে নেই 
+                কোন ব্যাক্তিতের লয়। 
+
+                একা একা চলি পথ 
+                ভয় কি হারানোর 
+                হারিয়েছি নিজেকে 
+                বহু আগে 
+                যে দেশ না ফেরানোর। 
+
+                থমকে থাকা চোখের পাতায় 
+                খুঁজতে গিয়ে কীসের নেশায় , 
+                নিত্য নতুন কাহিনীতে 
+                প্রেক্ষাপটে বাড়ছে ভর? 
+                সংশয় ডোবা বচনমালা 
+                ইচ্ছে-ঘুরির সুতো কাটা 
+                নিয়ন্ত্রণের পরিধিতে 
+                জমছে শুধু ধূলিঝড়। 
+
+                যাত্রাপথে বিলম্বিত সময় 
+                কালক্ষেপণে ব্যস্ত চিত্ত,
+                নিয়মহীন মনসিকতার 
+                দুর্নিবার চলন 
+                নেশায় শুধু অর্থ-বিত্ত  
+                ভূলন্ঠিত জীবনের অলীক স্বপ্ন 
+                ধূলিসাৎ হওয়ার অপেক্ষায় 
+                প্রতিনিয়ত সবাই সে চেষ্টায় মগ্ন
+                কাকতালীয়তায় 
+                নির্ভরশীল হলে তো 
+                পতন হবে অবিশ্যম্ভাবী 
+                অতীব ভঙ্গুর-ভগ্ন। 
+
+                বর্শার বর্ষণ 
+                ফ্যাকাশে দর্শন 
+                সময়ের ফ্রেমে বন্দি। 
+                বাহানাতে ভরপুর 
+                অলসতা এরিয়ে 
+                আঁটি কত শত ফন্দি। 
+
+                একবার চোখ বুঝে 
+                শব্দ মুখে গুঁজে 
+                ব্যস্ত লিখতে কবিতা । 
+                লেখা শেষ হল না যে 
+                শব্দ মাঝে হারিয়েছে 
+                কর্মে শুধু এই ভণিতা। 
+            </div>
+        </section>
+
+        <div class="vintage-divider"></div>
+
+        <!-- Monologue Wordplay -->
+        <section class="max-w-md mx-auto py-10">
+            <div class="grid grid-cols-2 gap-8 text-center text-stone-600 italic">
+                <p>পরিচয়<br><span class="text-stone-800 font-bold">কিছু শব্দের</span><br>বিনিময়।</p>
+                <p>মাঝে মাঝে<br><span class="text-stone-800 font-bold">চেষ্টাতে</span><br>আনাড়ি সব অভিনয়।</p>
+                <p>পরিণয়<br><span class="text-stone-800 font-bold">ইচ্ছেতে বাক্যতে</span><br>চোখ দুটি নির্ভয়।</p>
+                <p>অবিনয়<br><span class="text-stone-800 font-bold">কভু নয় তবু মন</span><br>ভীত রয়।</p>
+            </div>
+        </section>
+
+        <div class="vintage-divider"></div>
+
+        <!-- Prose Narrative -->
+        <section class="py-12">
+            <h2 class="header-title text-center text-xs mb-12 text-stone-400">Section II: গদ্য ও সমাচার</h2>
+            
+            <div class="prose-text space-y-12">
+                <div class="text-center italic text-stone-500 py-4">
+                    "আগন্তুক সে তবে অচেনা নয়... তিথি জানিয়েছিল বলে অতিথিও নয়..."
+                </div>
+
+                <p class="dropcap">
+                    জগত সংসারে অনিয়মের নিয়ম ভাঙ্গার গল্প অতটা শ্রুতিমধুর নয়। প্রায়ই স্মৃতি-বিস্মৃতির মঝে স্তব্ধ হয়ে তাকিয়ে থাকা ছাড়া কোনো উপায়ন্তর থাকে না। খুচরা কিছু কাহিনীও হয়ে ওঠে ইউরাল সমান। মেঘের আনাগোনা বেড়ে যাওয়ায় সূর্যের কিরণ অভিমানে দাররুদ্ধ হয়ে বসে থাকে। সহসা ঝড়ো হাওয়ার সাথে এক পশলা বৃষ্টি কোথায় থেকে যেন আবার গোধূলিপূর্ব বিকালের রঙিন প্রকৃতির আয়োজন করে। সবকিছু এত দ্রুততার সাথে ঘটতে থাকে যে গন্তব্যহীন পথিক শুধু নিরুপায় হয়ে চেয়ে থাকে দূর দিগন্তে। মনে তার সংশয়, এ মেঘ কেটে গেলেও সামনে অপেক্ষমাণ নিশ্চিত বর্ষা। রাতের ঘনকালো অবয়ব এর সাথে যখন ভারী বর্ষা মিশে প্রলয়রুপী হয়ে উঠবে , তখন হে পথিক , কোথায় ঠাই পাবে তুমি?
+                </p>
+
+                <div class="flex justify-end">
+                    <span class="date-stamp">০৪ মে ২০২৫</span>
+                </div>
+
+                <p>
+                    যদি জানতে চান আমার শান্তি কিসে – বেশী কিছু বলতে পারব না। বলতে চাই না ব্যাপারটা এমনও না অবশ্য। বলা শুরু করলে নিমিষেই ফুরিয়ে যাবে। খুব সামান্য বিষয়গুলোই আমাকে প্রশান্তি দেয়। আমার জন্যে যথেষ্ট – একটি প্রানবন্ত হাসি , খানিকক্ষণ অপলক দৃষ্টিতে চেয়ে থাকা। মৃদুস্বরে বাতাস বয়ে চলা, সকালের স্নিগ্ধতা সাথে গভীর রাতের নিস্তব্ধতা। মাঝে মাঝে নিজের খুদ্র স্বাধীন সত্ত্বাকে জাগ্রত করে আনমনে বসে থাকা। বইয়ের পাতায় ইতিহাস খুঁজতে ব্যস্ত হওয়া। অথবে কাগজে শব্দ নকশা করা। তারপর উচ্চবিলাসী মন নিজের উপর ক্ষুব্ধ হয়ে ওঠে, আকাশ-কুসুম কল্পনা করে মস্তিষ্কের সিংহভাগ দখল করে নেয় আকস্মিকভাবে। তবে সময়ের সাথে নদীর বয়ে চলার মতোন করেই প্রেক্ষাপট বদলাতে শুরু করে। করপুরের ন্যায় উড়ে জায় প্রক্রিয়াধীন সব কল্পনাজট। বিশদ ব্যাখ্যার প্রয়োজনীয়তা বিলীন হয়ে যায় ঠিক এই মুহূর্তে এসেই। নতুন করে আবার ভিড়তে শুরু করে সাহসী মাঝির নৌকা।
+                </p>
+
+                <p>
+                    ধানের গন্ধে গা মেখে , মাটির রঙ্গে মিশে , রোদে পুড়ে কালো পিকেশ হওয়ার তীব্র বাসনা আমার। মা-মাটির টানে প্রচণ্ড আগ্রহী চিত্ত শুধু অপেক্ষায় মুক্তির সম্ভাবনায়। জগত সংসারে ব্যস্ত পথিক হয়ে ঘরে ফেরা যে বড়ই কঠিন বিষয়। স্রোতের বিপরীতে নৌকা বাইতে প্রয়োজন প্রচণ্ড সাহস- অসম্ভব আত্মশক্তি। দিনশেষে প্রাপ্তি দিয়ে বিচার করলে তা বাস্তবসম্মত হয় না। সামনের দিনের আশায় অতীত আর বর্তমানকে অস্বীকার করা অনুচিত। কেননা, অতীত বর্তমান মিথ্যা নয়। বরং ভবিষ্যতই মাঝে মাঝে অনিশ্চয়তার চাদরে নিজেকে জড়িয়ে প্রচণ্ড রহস্যময় করে রাখে আপন সত্ত্বাকে।
+                </p>
+
+                <div class="quote-block">
+                    আসন্ন সুখের কল্পনায় ভাবনায় হৃদয় মোহিত হয় স্বপ্নিল দৃশের আভায়। বয়ে যায় প্রশান্তির মৃদু আভায়। বয়ে যায় প্রশান্তির আমেজ। রুপালি ধারায় প্রবাহিত হয় প্রানের লুকায়িত ইচ্ছা; স্নিগ্ধ ছোঁয়ার আশায়। দিগন্তরেখার ঝলকিত নয়নে আলোর লুকোচুরি আর বিচিত্র সব কল্পনা মিশে তৈরি হয় বিস্তৃত ভালোবাসা পরিক্রমা। চিন্তাশীল হতে তাই মন্থর দৃষ্টিভঙ্গি এবং একগুঁয়েমি প্রকৃতি পরিহার অতীব আবশ্যক।
+                </div>
+            </div>
+        </section>
+
+        <div class="vintage-divider"></div>
+
+        <!-- English Manuscripts -->
+        <section class="py-12">
+            <h2 class="header-title text-center text-xs mb-16 text-stone-400">Section III: Manuscripts</h2>
+            
+            <div class="eng-font text-center space-y-24">
+                <div>
+                    <h3 class="text-3xl mb-8 text-stone-800">The Silent Nature</h3>
+                    <div class="text-xl leading-relaxed space-y-6 text-stone-600 italic">
+                        <p>The silent nature roars out in anger,<br>Witnessing the misery caused by Earth’s voyagers.</p>
+                        <p>Punishment now seems certain—<br>None can resist its call,<br>For nature always returns<br>To mend the broken all.</p>
+                        <p>For all of us it is a sign<br>To rise and act this day;<br>Otherwise our very existence<br>May slowly fade away.</p>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-3xl mb-8 text-stone-800">And I Leave —</h3>
+                    <div class="text-xl leading-relaxed space-y-6 text-stone-600 italic">
+                        <p>I leave because I was happy—<br>Too blessed, too privileged,<br>Loved, cared for, and praised;<br>Pain had no real place.</p>
+                        <p>I kept thriving endlessly,<br>And wondered deep inside:<br>Why don’t I ever get hurt?<br>No answer, no guide.</p>
+                        <p class="font-bold text-stone-800 mt-8">Still, I leave—<br>Because I was happy.</p>
+                    </div>
+                </div>
+
+                <div class="pt-10 border-t border-stone-200 text-stone-500 italic text-lg leading-relaxed max-w-lg mx-auto">
+                    Perhaps I will be loved again, Loved by my own soul, Wrapped in a package Of worldly pain. Alone, my existence defies words, For hidden souls are always advised. Yet the adviser herself has vanished for a year. Knowing the inevitable truth, I finally stopped Letting my tears appear.
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature Essay -->
+        <section class="mt-32">
+            <div class="text-center mb-16">
+                <h2 class="eng-font text-6xl text-stone-800">Ashes</h2>
+                <div class="w-12 h-[1px] bg-stone-300 mx-auto mt-4"></div>
+            </div>
+            
+            <div class="eng-font prose-text text-xl space-y-10 leading-relaxed text-stone-800 first-letter:text-7xl first-letter:text-stone-400 first-letter:mr-2">
+                <p>I was searching for a topic, but found my life instead— a poem without a title, a magazine with torn pages, music playing without rhythm, beauty without a frame. I know the way I am lost. The anchor of my life slipped quietly into a depth I never measured. Chaos didn’t arrive like a storm— it grew gently from my own hands. No anomaly, no curse, only choices I did not understand until they became consequences. Here I stand, bound inside the solitude of darkness, willpower crouching beneath the long shadow of fate. Winter surrounds me— sharp, unforgiving, honest.</p>
+                
+                <p>And then— you arrived. Tell me, why are you here when spring is not supposed to come yet? I do not deserve new flowers. My soil is tired, my seasons confused. Why did you leave your paradise? I warned you— I am only dust from a fallen civilization, ruins learning how to breathe again. Look closely: see how perfectly imperfect I am. You are a poem written in complete sentences. I am a rough draft, ink spilled, margins broken. Yet I dream— not of possessing you, but of experiencing life beside you.</p>
+
+                <p>I want to show you my country, its scars, its victories, the soil that raised me, the medals that proved I once stood tall. I want you to listen when my words stumble, to respect the silence I carry like an accent. I want to be your photographer, capturing your laughter as evidence that joy exists. Let yourself be angry with me— so I may learn how to break storms gently, how to rebuild trust.</p>
+
+                <p>I want to know your perspective, the world through your eyes. Your choices. Your preferences. Your wishes. Tell me— what do you want to become? What makes you feel alive even on ordinary days? And now listen to me— this is the truth I hide inside poetry: I am not asking why you are flawless— the world has always known how to create light. I am asking why your eyes pause on someone still becoming, on a soul unfinished, edges rough, yet breathing hope.</p>
+
+                <p>Spring does not arrive as a reward. It comes to whisper to the stubborn winter that no night has ever signed a contract with time. If I am dust, teach me patience— how dust learns humility, how it becomes soil strong enough to hold roots. If I am broken, let me be honest— for truth is the only fracture that lets light stay. And if you are here— not to rescue, not to repair, but simply to remain— then perhaps this nameless soul of mine has finally learned how to answer when life calls it home.</p>
+            </div>
+        </section>
+
+        <!-- Final Signoff -->
+        <footer class="mt-40 pb-10 text-center">
+            <div class="vintage-divider"></div>
+            <p class="eng-font italic text-stone-400 text-lg mb-8">End of the Folio</p>
+            <div class="text-[10px] uppercase tracking-[0.5em] text-stone-300">Printed digitally — MMXXVI</div>
+        </footer>
+    </div>
+
+</body>
+</html>
